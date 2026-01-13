@@ -1,0 +1,19 @@
+{
+  "name": "practical-agent-skills",
+  "owner": {
+    "name": "Mars Wong",
+    "email": "marswong618@gmail.com"
+  },
+  "metadata": {
+    "description": "A curated marketplace of practical agent skills for building powerful personal apps with Claude",
+    "version": "1.0.0"
+  },
+  "plugins": [
+		{
+      "name": "feature-planning",
+      "description": "Approach project feature planning systematically.",
+      "source": "./kills/feature-planning",
+      "strict": false
+    }
+  ]
+}
